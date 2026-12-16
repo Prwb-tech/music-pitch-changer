@@ -53,7 +53,7 @@ If you came here to change pitch online, YouTube is the easiest place to try it.
 
 The next video in the same tab keeps your shift, which is handy for a playlist. A page reload starts from zero, unless you turn on **Remember for this site** in the popup.
 
-<p align="center"><img src="remember-site (2).png" width="800" alt="YouTube pitch shifter with Remember for this site turned on"></p>
+<p align="center"><img src="remember-site2.png" width="800" alt="YouTube pitch shifter with Remember for this site turned on"></p>
 
 ## How many semitones do I need?
 
