@@ -53,7 +53,7 @@ If you came here to change pitch online, YouTube is the easiest place to try it.
 
 The next video in the same tab keeps your shift, which is handy for a playlist. A page reload starts from zero, unless you turn on **Remember for this site** in the popup.
 
-<p align="center"><img src="remember-site.png" width="800" alt="YouTube pitch shifter with Remember for this site turned on"></p>
+<p align="center"><img src="remember-site (2).png" width="800" alt="YouTube pitch shifter with Remember for this site turned on"></p>
 
 ## How many semitones do I need?
 
@@ -84,10 +84,6 @@ So a 120 BPM track at −3 semitones is still a 120 BPM track. You can play alon
 ## Change video pitch on other sites
 
 Nothing here is tied to YouTube. Key Changer is a general audio pitch changer for the browser tab: a lesson on a course site, a demo a bandmate sent you, a concert recording, a track on a music page. If the page has a regular video or audio player, try it. The exceptions are listed under [Limits](#limits).
-
-<!-- SCREENSHOT: upload other-site.png, then remove the comment marks around the next line
-<p align="center"><img src="other-site.png" width="800" alt="Video pitch changer working on a site other than YouTube"></p>
--->
 
 ## A song key changer for singers, guitarists and teachers
 
